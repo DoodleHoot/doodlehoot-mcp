@@ -1,0 +1,59 @@
+{
+  "name": "doodlehoot-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.DoodleHoot/doodlehoot-mcp",
+  "description": "MCP server to search 100+ free step-by-step kids drawing lessons (ages 4-12) in EN, ZH, JA, ES.",
+  "license": "MIT",
+  "author": "DoodleHoot <support@doodlehoot.com> (https://doodlehoot.com)",
+  "homepage": "https://doodlehoot.com/en",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DoodleHoot/doodlehoot-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DoodleHoot/doodlehoot-mcp/issues"
+  },
+  "type": "module",
+  "bin": {
+    "doodlehoot-mcp": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "SKILL.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "drawing",
+    "how-to-draw",
+    "kids",
+    "education",
+    "worksheets",
+    "homeschool",
+    "parenting",
+    "doodlehoot"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "typescript": "^5.8.3"
+  }
+}

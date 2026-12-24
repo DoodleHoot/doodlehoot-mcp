@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.DoodleHoot/doodlehoot-mcp",
+  "title": "DoodleHoot Kids Drawing Lessons",
+  "description": "MCP server to search 100+ free step-by-step kids drawing lessons (ages 4-12) in EN, ZH, JA, ES.",
+  "version": "0.1.0",
+  "websiteUrl": "https://doodlehoot.com/en",
+  "icons": [
+    {
+      "src": "https://doodlehoot.com/icons/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://doodlehoot.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/DoodleHoot/doodlehoot-mcp",
+    "source": "github",
+    "id": "1510131051"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "doodlehoot-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

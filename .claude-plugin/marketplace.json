@@ -1,0 +1,23 @@
+{
+  "name": "doodlehoot",
+  "owner": {
+    "name": "DoodleHoot",
+    "email": "support@doodlehoot.com"
+  },
+  "metadata": {
+    "description": "Official DoodleHoot MCP server and skill for free step-by-step kids paper drawing lessons.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "doodlehoot-mcp",
+      "source": "./",
+      "description": "MCP server to search 100+ free step-by-step kids drawing lessons (ages 4-12) in EN, ZH, JA, ES.",
+      "version": "0.1.0",
+      "homepage": "https://doodlehoot.com/en",
+      "repository": "https://github.com/DoodleHoot/doodlehoot-mcp",
+      "license": "MIT",
+      "category": "education"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "doodlehoot-mcp",
+  "displayName": "DoodleHoot Kids Drawing Lessons",
+  "version": "0.1.0",
+  "description": "MCP server to search 100+ free step-by-step kids drawing lessons (ages 4-12) in EN, ZH, JA, ES.",
+  "author": {
+    "name": "DoodleHoot",
+    "email": "support@doodlehoot.com",
+    "url": "https://doodlehoot.com/en"
+  },
+  "homepage": "https://doodlehoot.com/en",
+  "repository": "https://github.com/DoodleHoot/doodlehoot-mcp",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}
