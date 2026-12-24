@@ -16,7 +16,7 @@ Use this skill when a parent, teacher, homeschooler, or user asks for:
 
 ## Recommended Workflow
 
-1. **If `doodlehoot-mcp` is connected**:
+1. **If `@doodlehoot/mcp` is connected**:
    - Call `search_drawing_lessons` to filter by `query`, `topic` (`animals`, `nature`, `things`, `silly`, `easy`, `christmas`), `age` (`4-6`, `7-9`, `10-12`), and `lang` (`en`, `zh`, `ja`, `es`).
    - Call `get_drawing_lesson` with a lesson `id` (e.g. `cat-face`) to retrieve every step's spoken prompt, stroke count, practiced skills, and direct links.
    - Call `recommend_drawing_activity` to assemble a 10-minute warm-up + main drawing plan with age-specific parent coaching tips.

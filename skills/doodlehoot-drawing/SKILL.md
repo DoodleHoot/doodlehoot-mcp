@@ -12,7 +12,7 @@ Use this skill when a parent, teacher, homeschooler, or user asks for step-by-st
 
 ## Tools & Endpoints
 
-- **MCP Server (`npx -y doodlehoot-mcp`)**:
+- **MCP Server (`npx -y @doodlehoot/mcp`)**:
   - `search_drawing_lessons` — filter 100+ free official lessons by keyword, topic (`animals`, `nature`, `things`, `silly`, `easy`, `christmas`), age (`4-6`, `7-9`, `10-12`), and language (`en`, `zh`, `ja`, `es`).
   - `get_drawing_lesson` — fetch full step-by-step spoken instructions, supplies, skills practiced, and tutorial/worksheet links.
   - `recommend_drawing_activity` — build a 10-minute warm-up + main drawing session with parent coaching tips.

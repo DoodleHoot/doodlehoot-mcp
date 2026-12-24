@@ -16,7 +16,7 @@ if (args.includes('--help') || args.includes('-h')) {
       'MCP server to search 100+ free step-by-step kids drawing lessons (ages 4-12) in EN, ZH, JA, ES.',
       '',
       'Usage:',
-      '  npx -y doodlehoot-mcp',
+      '  npx -y @doodlehoot/mcp',
       '',
       'Website: https://doodlehoot.com/en',
       'Repository: https://github.com/DoodleHoot/doodlehoot-mcp',

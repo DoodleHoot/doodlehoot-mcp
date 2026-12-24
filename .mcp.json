@@ -2,7 +2,7 @@
   "mcpServers": {
     "doodlehoot": {
       "command": "npx",
-      "args": ["-y", "doodlehoot-mcp"]
+      "args": ["-y", "@doodlehoot/mcp"]
     }
   }
 }

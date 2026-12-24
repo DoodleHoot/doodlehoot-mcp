@@ -1,8 +1,8 @@
-# DoodleHoot MCP Server (`doodlehoot-mcp`)
+# DoodleHoot MCP Server (`@doodlehoot/mcp`)
 
 Official [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for **[DoodleHoot](https://doodlehoot.com/en)** — a paper-first, step-by-step drawing teacher for kids ages 4–12.
 
-With `doodlehoot-mcp`, AI assistants (Claude Desktop, Claude Code, Cursor, Gemini CLI, Windsurf, and any MCP client) can search **100+ free official step-by-step drawing lessons**, fetch spoken step-by-step instructions, and plan 10-minute off-screen paper-and-pencil drawing activities in **English (`en`), Simplified Chinese (`zh`), Japanese (`ja`), and Spanish (`es`)**.
+With `@doodlehoot/mcp`, AI assistants (Claude Desktop, Claude Code, Cursor, Gemini CLI, Windsurf, and any MCP client) can search **100+ free official step-by-step drawing lessons**, fetch spoken step-by-step instructions, and plan 10-minute off-screen paper-and-pencil drawing activities in **English (`en`), Simplified Chinese (`zh`), Japanese (`ja`), and Spanish (`es`)**.
 
 - **Zero API keys or sign-in required** — reads DoodleHoot's public lesson catalog over HTTPS.
 - **Paper-and-pencil first** — children watch calm animated strokes on any screen and draw on real paper with a regular pencil or crayon (no tablet stylus needed).
@@ -15,7 +15,7 @@ With `doodlehoot-mcp`, AI assistants (Claude Desktop, Claude Code, Cursor, Gemin
 Run directly with `npx`:
 
 ```bash
-npx -y doodlehoot-mcp
+npx -y @doodlehoot/mcp
 ```
 
 ### Claude Desktop (`claude_desktop_config.json`)
@@ -25,7 +25,7 @@ npx -y doodlehoot-mcp
   "mcpServers": {
     "doodlehoot": {
       "command": "npx",
-      "args": ["-y", "doodlehoot-mcp"]
+      "args": ["-y", "@doodlehoot/mcp"]
     }
   }
 }
@@ -38,7 +38,7 @@ npx -y doodlehoot-mcp
   "mcpServers": {
     "doodlehoot": {
       "command": "npx",
-      "args": ["-y", "doodlehoot-mcp"]
+      "args": ["-y", "@doodlehoot/mcp"]
     }
   }
 }
@@ -47,7 +47,7 @@ npx -y doodlehoot-mcp
 ### Claude Code
 
 ```bash
-claude mcp add doodlehoot -- npx -y doodlehoot-mcp
+claude mcp add doodlehoot -- npx -y @doodlehoot/mcp
 ```
 
 ### Agent Skill (`skills.sh`)

@@ -219,6 +219,9 @@ test('Registry manifest files are valid and share consistent version and length 
   const claudePlugin = JSON.parse(await readFile(resolve(ROOT_DIR, '.claude-plugin/plugin.json'), 'utf8'));
   const cursorPlugin = JSON.parse(await readFile(resolve(ROOT_DIR, '.cursor-plugin/plugin.json'), 'utf8'));
 
+  assert.equal(pkg.name, '@doodlehoot/mcp');
+  assert.equal(pkg.publishConfig?.access, 'public');
+  assert.equal(serverJson.packages[0].identifier, '@doodlehoot/mcp');
   assert.equal(pkg.version, SERVER_VERSION);
   assert.equal(serverJson.version, SERVER_VERSION);
   assert.equal(serverJson.packages[0].version, SERVER_VERSION);
