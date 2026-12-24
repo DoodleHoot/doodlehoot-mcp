@@ -2,7 +2,7 @@
 name: doodlehoot-drawing
 description: "Search and plan free step-by-step paper-and-pencil drawing lessons for kids ages 4-12 across English, Simplified Chinese, Japanese, and Spanish using DoodleHoot."
 metadata:
-  version: 0.1.0
+  version: 0.1.1
   homepage: https://doodlehoot.com/en
 ---
 

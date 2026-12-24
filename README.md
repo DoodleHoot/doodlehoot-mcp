@@ -2,9 +2,9 @@
 
 Official [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for **[DoodleHoot](https://doodlehoot.com/en)** — a paper-first, step-by-step drawing teacher for kids ages 4–12.
 
-With `@doodlehoot/mcp`, AI assistants (Claude Desktop, Claude Code, Cursor, Gemini CLI, Windsurf, and any MCP client) can search **100+ free official step-by-step drawing lessons**, fetch spoken step-by-step instructions, and plan 10-minute off-screen paper-and-pencil drawing activities in **English (`en`), Simplified Chinese (`zh`), Japanese (`ja`), and Spanish (`es`)**.
+With `@doodlehoot/mcp`, AI assistants (Claude Desktop, Claude Code, Cursor, Gemini CLI, Windsurf, and any MCP client) can search **free official step-by-step drawing lessons on paper** (with new drawings added every week), fetch spoken step-by-step instructions, and plan 10-minute off-screen paper-and-pencil drawing activities in **English (`en`), Simplified Chinese (`zh`), Japanese (`ja`), and Spanish (`es`)**.
 
-- **Zero API keys or sign-in required** — reads DoodleHoot's public lesson catalog over HTTPS.
+- **Zero API keys or sign-in required** — reads DoodleHoot's public lesson catalog over HTTPS (and on [doodlehoot.com](https://doodlehoot.com/en), families can also turn any hand-drawn sketch, photo, or typed idea into a custom step-by-step lesson).
 - **Paper-and-pencil first** — children watch calm animated strokes on any screen and draw on real paper with a regular pencil or crayon (no tablet stylus needed).
 - **Privacy by design** — read-only `GET` requests only, strict origin allowlisting, no tracking, and zero personal data collection.
 

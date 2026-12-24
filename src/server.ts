@@ -14,7 +14,7 @@ import {
 } from './client.js';
 
 export const SERVER_NAME = 'doodlehoot-mcp';
-export const SERVER_VERSION = '0.1.0';
+export const SERVER_VERSION = '0.1.1';
 
 const READ_ONLY_ANNOTATIONS = {
   readOnlyHint: true,
@@ -57,7 +57,7 @@ export function createDoodleHootServer(options: DoodleHootClientOptions = {}): M
     {
       title: 'Search Kids Step-by-Step Drawing Lessons',
       description:
-        'Search 100+ free paper-and-pencil step-by-step drawing lessons for kids ages 4-12 on DoodleHoot across English (en), Simplified Chinese (zh), Japanese (ja), and Spanish (es). Filter by keyword, topic, or age group.',
+        'Search free step-by-step drawing lessons on paper for kids ages 4-12 on DoodleHoot (updated weekly) across English (en), Simplified Chinese (zh), Japanese (ja), and Spanish (es). Filter by keyword, topic, or age group.',
       inputSchema: {
         query: z
           .string()

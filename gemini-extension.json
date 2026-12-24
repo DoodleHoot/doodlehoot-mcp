@@ -1,7 +1,7 @@
 {
   "name": "doodlehoot-mcp",
-  "version": "0.1.0",
-  "description": "MCP server to search 100+ free step-by-step kids drawing lessons (ages 4-12) in EN, ZH, JA, ES.",
+  "version": "0.1.1",
+  "description": "MCP server to search free step-by-step drawing lessons on paper for kids ages 4-12 (EN/ZH/JA/ES).",
   "mcpServers": {
     "doodlehoot": {
       "command": "npx",

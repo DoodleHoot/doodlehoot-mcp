@@ -13,7 +13,7 @@ if (args.includes('--help') || args.includes('-h')) {
   process.stdout.write(
     [
       `${SERVER_NAME} v${SERVER_VERSION}`,
-      'MCP server to search 100+ free step-by-step kids drawing lessons (ages 4-12) in EN, ZH, JA, ES.',
+      'MCP server to search free step-by-step drawing lessons on paper for kids ages 4-12 (EN/ZH/JA/ES).',
       '',
       'Usage:',
       '  npx -y @doodlehoot/mcp',

@@ -287,7 +287,7 @@ export class DoodleHootClient {
       method: 'GET',
       headers: {
         Accept: 'application/json',
-        'User-Agent': 'doodlehoot-mcp/0.1.0 (+https://github.com/DoodleHoot/doodlehoot-mcp)',
+        'User-Agent': 'doodlehoot-mcp/0.1.1 (+https://github.com/DoodleHoot/doodlehoot-mcp)',
       },
       redirect: 'error',
       signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
@@ -306,7 +306,7 @@ export class DoodleHootClient {
       method: 'GET',
       headers: {
         Accept: 'text/plain',
-        'User-Agent': 'doodlehoot-mcp/0.1.0 (+https://github.com/DoodleHoot/doodlehoot-mcp)',
+        'User-Agent': 'doodlehoot-mcp/0.1.1 (+https://github.com/DoodleHoot/doodlehoot-mcp)',
       },
       redirect: 'error',
       signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
