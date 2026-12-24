@@ -1,5 +1,8 @@
 # DoodleHoot MCP Server (`@doodlehoot/mcp`)
 
+[![npm version](https://img.shields.io/npm/v/@doodlehoot/mcp.svg)](https://www.npmjs.com/package/@doodlehoot/mcp)
+[![Glama Score](https://glama.ai/mcp/servers/DoodleHoot/doodlehoot-mcp/badges/score.svg)](https://glama.ai/mcp/servers/DoodleHoot/doodlehoot-mcp)
+
 Official [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for **[DoodleHoot](https://doodlehoot.com/en)** — a paper-first, step-by-step drawing teacher for kids ages 4–12.
 
 With `@doodlehoot/mcp`, AI assistants (Claude Desktop, Claude Code, Cursor, Gemini CLI, Windsurf, and any MCP client) can search **free official step-by-step drawing lessons on paper** (with new drawings added every week), fetch spoken step-by-step instructions, and plan 10-minute off-screen paper-and-pencil drawing activities in **English (`en`), Simplified Chinese (`zh`), Japanese (`ja`), and Spanish (`es`)**.
@@ -115,6 +118,17 @@ Build a ready-to-use 10-minute paper drawing plan (one 3-minute starter drawing 
 - **Printable Step-by-Step Drawing Worksheets (A4 & US Letter)**: [doodlehoot.com/en/worksheets](https://doodlehoot.com/en/worksheets)
 - **Parent & Teacher Drawing Guides**: [doodlehoot.com/en/guides](https://doodlehoot.com/en/guides)
 - **About & Child Privacy Commitments**: [doodlehoot.com/en/about](https://doodlehoot.com/en/about)
+
+---
+
+## Inspect & Test Online on Glama
+
+You can preview `@doodlehoot/mcp` before installing it locally via its [Glama MCP server listing](https://glama.ai/mcp/servers/DoodleHoot/doodlehoot-mcp):
+
+- Browse every registered tool, prompt, and resource schema and check its automated quality score.
+- Test the server online directly in your browser using [MCP Inspector](https://glama.ai/mcp/inspector).
+
+[![doodlehoot-mcp MCP server](https://glama.ai/mcp/servers/DoodleHoot/doodlehoot-mcp/badges/card.svg)](https://glama.ai/mcp/servers/DoodleHoot/doodlehoot-mcp)
 
 ---
 
