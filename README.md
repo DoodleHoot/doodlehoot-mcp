@@ -1,5 +1,7 @@
 # DoodleHoot MCP Server (`@doodlehoot/mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-doodlehoot-doodlehoot-mcp-f6f82c50/badge.svg)](https://www.tensorblock.co/mcp/servers/github-doodlehoot-doodlehoot-mcp-f6f82c50)
+
 [![npm version](https://img.shields.io/npm/v/@doodlehoot/mcp.svg)](https://www.npmjs.com/package/@doodlehoot/mcp)
 [![Glama Score](https://glama.ai/mcp/servers/DoodleHoot/doodlehoot-mcp/badges/score.svg)](https://glama.ai/mcp/servers/DoodleHoot/doodlehoot-mcp)
 
